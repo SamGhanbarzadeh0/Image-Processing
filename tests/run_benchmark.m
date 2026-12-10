@@ -69,6 +69,7 @@ for i=1:8
     if size(A,3)==3,A=rgb2gray(A);end
     I=im2double(A);
     if max(size(I))>256,I=imresize(I,256/max(size(I)));end
+    I=min(max(I,0),1); % Keep interpolated intensities in the histogram range.
     inputData{i}=I;
     rel=erase(file,[matlabroot filesep]);
     manifest(i,:)={candidates{i},'LOADED',rel,dimensions,size(I,1),size(I,2)};
