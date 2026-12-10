@@ -50,7 +50,7 @@ MATLAB R2024a with Image Processing Toolbox. Open a method folder and run its pr
 
 ## Limitations
 
-The synthetic images contain predefined shapes and illumination fields. Sensitivity settings are fixed, including the previously selected centered Bradley setting. The eight sample images have no reference masks; the reported segmentation measures are descriptive. Runtime depends on the computing environment.
+The synthetic images contain predefined shapes and illumination fields. Window sizes and sensitivities are held fixed within each configuration. The centered Bradley sensitivity of 0.08 was selected using synthetic images. The eight sample images have no reference masks; the reported segmentation measures are descriptive. Runtime depends on the computing environment.
 
 ## References
 

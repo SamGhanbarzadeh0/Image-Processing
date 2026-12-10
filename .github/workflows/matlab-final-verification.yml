@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   matlab:
@@ -18,6 +18,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
       - uses: matlab-actions/setup-matlab@f9e43010f1ae678f7cfa0542fe2a4f60f7d1ad8d
         with:
           release: R2024a
@@ -25,13 +27,4 @@ jobs:
           cache: true
       - uses: matlab-actions/run-command@bfa857648f4895aa98a446fe41c85e0788421ed5
         with:
-          command: run('tests/run_tests.m'); run('tests/run_benchmark.m')
-      - name: Save experiment results
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add 'Chapter 2 - Image Thresholding'
-          if ! git diff --cached --quiet; then
-            git commit -m "update thresholding experiment results"
-            git push origin HEAD:main
-          fi
+          command: run('tests/run_tests.m')
