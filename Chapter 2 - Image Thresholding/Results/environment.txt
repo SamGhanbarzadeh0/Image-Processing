@@ -1,0 +1,4 @@
+MATLAB: 24.1.0.3303086 (R2024a) Update 9
+OS: GLNXA64
+60 synthetic images (128 x 128); 13 configurations
+8 MATLAB sample images; 9 configurations

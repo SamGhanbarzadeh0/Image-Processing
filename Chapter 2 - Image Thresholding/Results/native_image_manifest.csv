@@ -1,0 +1,9 @@
+Filename,Status,InstalledPath,OriginalDimensions,Height,Width
+cameraman.tif,LOADED,toolbox/images/imdata/cameraman.tif,256x256,256,256
+coins.png,LOADED,toolbox/images/imdata/coins.png,246x300,210,256
+rice.png,LOADED,toolbox/images/imdata/rice.png,256x256,256,256
+peppers.png,LOADED,toolbox/matlab/imagesci/peppers.png,384x512,192,256
+saturn.png,LOADED,toolbox/images/imdata/saturn.png,1500x1200,256,205
+printedtext.png,LOADED,toolbox/images/imdata/printedtext.png,918x1632,144,256
+pout.tif,LOADED,toolbox/images/imdata/pout.tif,291x240,256,212
+liftingbody.png,LOADED,toolbox/images/imdata/liftingbody.png,512x512,256,256

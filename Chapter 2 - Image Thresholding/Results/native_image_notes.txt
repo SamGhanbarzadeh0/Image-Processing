@@ -1,0 +1,1 @@
+The MATLAB sample images have no reference masks. Foreground fraction and eight-connected component count describe each segmentation.
